@@ -17,7 +17,7 @@ const Todo =()=>{
 
   return (
     <ul>
-      {todos.map((user)=>(<li key= {user.id}>{user.name}</li>))}
+      {todos.map((user)=>(<li key= {user.id}>{user.title}</li>))}
     </ul>
     )
 }
